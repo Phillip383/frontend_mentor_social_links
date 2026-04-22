@@ -1,34 +1,53 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
-<head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0"> <!-- displays site properly based on user's device -->
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <!-- displays site properly based on user's device -->
 
-  <link rel="icon" type="image/png" sizes="32x32" href="./assets/images/favicon-32x32.png">
-  
-  <title>Frontend Mentor | Social links profile</title>
+    <link
+      rel="icon"
+      type="image/png"
+      sizes="32x32"
+      href="./assets/images/favicon-32x32.png"
+    />
+    <link rel="stylesheet" href="./styles.css" />
+    <title>Frontend Mentor | Social links profile</title>
+  </head>
+  <body>
+    <div class="container">
+      <div id="user">
+        <img id="pic" src="./assets/images/me.jpg" alt="" />
+        <p id="name">Phillip Wood</p>
+        <p id="location">Atlanta, Georgia</p>
+        <p>
+          "Aspiring Full-Stack devloper with an avid curosity and love of
+          learning."
+        </p>
+      </div>
+      <div id="links-container">
+        <div id="github-link" class="link-card">
+          <a href="https://github.com/Phillip383">GitHub</a>
+        </div>
+        <div id="frontendmentor-link" class="link-card">
+          <a href="https://www.frontendmentor.io/profile/Phillip383"
+            >Frontend Mentor</a
+          >
+        </div>
+        <div id="linkedin-link" class="link-card">
+          <a href="www.linkedin.com/in/william-wood-b2b6bb220">LinkedIn</a>
+        </div>
+        <div id="twitter-link" class="link-card">
+          <a href="https://x.com/Phillipwood117">X</a>
+        </div>
+        <div id="instagram-link" class="link-card"><a>Instagram</a></div>
+      </div>
+    </div>
 
-  <!-- Feel free to remove these styles or customise in your own stylesheet 👍 -->
-  <style>
-    .attribution { font-size: 0.6875rem; text-align: center; }
-    .attribution a { color: hsl(228, 45%, 44%); }
-  </style>
-</head>
-<body>
-
-  Jessica Randall
-  London, United Kingdom
-  "Front-end developer and avid reader."
-
-  GitHub
-  Frontend Mentor
-  LinkedIn
-  Twitter
-  Instagram
-  
-  <footer class="attribution">
-    Challenge by <a href="https://www.frontendmentor.io?ref=challenge">Frontend Mentor</a>. 
-    Coded by <a href="#">Your Name Here</a>.
-  </footer>
-</body>
+    <footer class="attribution">
+      Challenge by
+      <a href="https://www.frontendmentor.io?ref=challenge">Frontend Mentor</a>.
+      Coded by <a href="#">Your Name Here</a>.
+    </footer>
+  </body>
 </html>

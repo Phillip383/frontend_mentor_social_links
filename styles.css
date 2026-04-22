@@ -1,0 +1,109 @@
+:root {
+  --green: hsl(75, 94%, 57%);
+
+  --gray-700: hsl(0, 0%, 20%);
+  --gray-800: hsl(0, 0%, 12%);
+  --gray-900: hsl(0, 0%, 8%);
+}
+
+@font-face {
+  font-family: "inter";
+  src: url("assets/fonts/Inter-VariableFont_slnt\,wght.ttf") fromat("ttf");
+}
+
+.attribution {
+  font-size: 0.6875rem;
+  text-align: center;
+}
+.attribution a {
+  color: hsl(228, 45%, 44%);
+}
+
+body {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  background-color: var(--gray-900);
+  color: white;
+  font-family: "inter";
+}
+
+footer {
+  height: 50px;
+  position: fixed;
+  left: 0;
+  bottom: 0;
+}
+
+p {
+  font-size: 14px;
+}
+
+#user {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
+
+#pic {
+  border-radius: 50%;
+  width: 100px;
+  height: 100px;
+}
+
+#name {
+  font-family: "inter";
+  font-weight: bold;
+  font-size: 20px;
+}
+
+#location {
+  font-weight: bold;
+  color: var(--green);
+}
+
+#links-container {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  gap: 10px;
+}
+
+.container {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  width: clamp(250px, 300px, 450px);
+  height: clamp(340px, 525px, 600px);
+  padding: 16px;
+  gap: 10px;
+  background-color: var(--gray-800);
+  border-radius: 10px;
+}
+
+.link-card {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-weight: bold;
+  font-size: 16px;
+  background-color: var(--gray-700);
+  height: clamp(30px, 40px, 50px);
+  width: clamp(190px, 225px, 250px);
+  border-radius: 5px;
+}
+
+.link-card a {
+  text-decoration: none;
+  color: white;
+}
+
+.link-card:hover {
+  background-color: hsl(0, 0%, 30%);
+  cursor: pointer;
+}
